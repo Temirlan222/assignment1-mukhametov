@@ -1,6 +1,7 @@
 import { createServer } from 'node:http';
 import { HttpError, sendJson } from './http.js';
 import { route } from './router.js';
+import { withBooks } from './storage.js';
 
 const port = Number(process.env.PORT || 3000);
 
@@ -23,6 +24,9 @@ const server = createServer(async (req, res) => {
     sendJson(res, 500, { error: { status: 500, message: 'Internal server error' } });
   }
 });
+
+// Create missing storage before accepting requests. CRUD requests report storage failures.
+await withBooks(() => {}).catch(() => console.error('Could not open books.json'));
 
 server.listen(port, () => {
   console.log(`Listening on http://localhost:${server.address().port}`);

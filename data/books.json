@@ -1,0 +1,47 @@
+[
+  {
+    "id": "aeaaa193-d719-4d31-8996-31e2a83de66e",
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "year": 1813,
+    "isRead": true,
+    "createdAt": "2026-12-17T08:43:50.119Z",
+    "updatedAt": "2026-12-17T08:43:50.119Z"
+  },
+  {
+    "id": "bde1563e-e454-4de6-b43e-678b4ed57fbd",
+    "title": "Emma",
+    "author": "Jane Austen",
+    "year": 1815,
+    "isRead": false,
+    "createdAt": "2026-12-17T08:43:50.119Z",
+    "updatedAt": "2026-12-17T08:43:50.119Z"
+  },
+  {
+    "id": "647ec121-d31f-43f0-88c9-da7dce5491b6",
+    "title": "Frankenstein",
+    "author": "Mary Shelley",
+    "year": 1818,
+    "isRead": true,
+    "createdAt": "2026-12-17T08:43:50.119Z",
+    "updatedAt": "2026-12-17T08:43:50.119Z"
+  },
+  {
+    "id": "ccddad28-8817-47d8-95ce-562736534bf6",
+    "title": "The Hobbit",
+    "author": "J. R. R. Tolkien",
+    "year": 1937,
+    "isRead": true,
+    "createdAt": "2026-12-17T08:43:50.119Z",
+    "updatedAt": "2026-12-17T08:43:50.119Z"
+  },
+  {
+    "id": "998ada99-d007-4a73-95b5-ba2072f8cc24",
+    "title": "A Wizard of Earthsea",
+    "author": "Ursula K. Le Guin",
+    "year": 1968,
+    "isRead": false,
+    "createdAt": "2026-12-17T08:43:50.119Z",
+    "updatedAt": "2026-12-17T08:43:50.119Z"
+  }
+]

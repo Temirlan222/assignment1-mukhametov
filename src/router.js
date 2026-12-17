@@ -1,9 +1,7 @@
 import { URL } from 'node:url';
 import { HttpError, sendJson } from './http.js';
 import { info, list, get, create, update, remove } from './handlers.js';
-import { resource } from './variant.js';
-
-export const collectionPath = `/api/${resource}`;
+import { collectionPath, resource } from './variant.js';
 
 const routes = {
   root: { GET: info },
