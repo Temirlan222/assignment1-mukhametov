@@ -36,7 +36,3 @@ Set `BASE=http://localhost:3000` in Bash and replace `<id>` with a book ID from 
 `server.js` receives and logs each request. `router.js` selects a handler using the HTTP method and URL. For writes, the handler reads the JSON body with `http.js`, checks the fields with `variant.js`, and saves the records through `storage.js`. The storage module uses `fs/promises`, so Node.js can run other callbacks while waiting for disk I/O. The handler sends the response and the server logs its final status.
 
 Import `postman/assignment1.postman_collection.json` into Postman and run it in order. The create request saves the new book ID for the later requests, and the delete request removes that book.
-
-## AI usage
-
-OpenAI Codex was used to read the assignment, write and verify the implementation, and prepare the README and Postman collection.
